@@ -1,7 +1,7 @@
 # Apps
 The home of downloadable APKs
 
-Welcome to my site. I am a one-man enterprise, and as a musician and a techie I wanted to simply make apps for me and with the futures that I wanted in them, since I find sometimes things are too convoluted or behave in an undesired way for me. So I decided to build for the moment these two apps. I truly hope you find them useful and that somehow improve your in a meaningful way. (Donation links are at the bottom of the settings in each app) 
+Welcome to my site. I am a one-man enterprise, and as a musician and a techie I wanted to simply make apps for me and with the futures that I wanted in them, since I find sometimes things are too convoluted or behave in an undesired way for me. So I decided to build for the moment these two apps. I truly hope you find them useful and that somehow improve your life in a meaningful way. (Donation links are at the bottom of the settings in each app) 
 
 The current apps in the suite are: 
 
