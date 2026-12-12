@@ -1,5 +1,4 @@
-# Apps
-The home of downloadable APKs
+# Lofy
 
 WHAT IS THIS?
 
